@@ -11,8 +11,12 @@ files, no compiled binaries, no saves.
 - Engine: **LumeGX-RDNA1** (LumeGX 1.0.8) by gabztoo and contributors,
   https://github.com/gabztoo/LumeGX-RDNA1, commit
   `d9b9e5e787613f529fd77745aad0505a9972d2c5` ("release: version 1.0.8", tag `v1.0.8`),
-  GPL-3.0-or-later. LumeGX is a modified version of larp-amd / larp / VIctory by Marvisak and
-  contributors; the upstream `LICENSE` and `CHANGELOG.md` are kept in this repository.
+  GPL-3.0-or-later. This build pulls and modifies/adapts LumeGX 1.0.8 (with the commits listed
+  below), including SonicRaT's replacement-shader work (LumeGX-RDNA1 PR #45, commit `4cd580f`);
+  it is not an exact merge of the upstream tree. LumeGX is itself a modified version of
+  larp-amd / larp / VIctory by Marvisak and contributors
+  (https://github.com/Marvisak/VIctory, GPL-3.0-or-later); the upstream `LICENSE` and
+  `CHANGELOG.md` are kept in this repository.
 - Optional upstream launcher: `LumeGX Launcher.exe` (LumeGX Vista by dgm21,
   https://github.com/dgm21/LumeGX-Vista, GPL-3.0-or-later); its source is in
   `apps/larp-launcher/` as upstream ships it (bundled unchanged in the release packages, not

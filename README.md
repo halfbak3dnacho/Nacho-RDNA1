@@ -68,5 +68,8 @@ Stable v1.0.11 binaries built from this source:
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE) and [SOURCE.md](SOURCE.md). Upstream engine: LumeGX-RDNA1
-(LumeGX 1.0.8) by gabztoo and contributors. No game files are included; not affiliated with
-Rockstar Games or Take-Two Interactive.
+(LumeGX 1.0.8) by gabztoo and contributors, pulled and modified/adapted in this build (including
+SonicRaT's PR #45 replacement-shader work, commit `4cd580f`; not an exact merge of upstream).
+LumeGX is itself a modified version of larp-amd / larp / VIctory by Marvisak and contributors
+(https://github.com/Marvisak/VIctory, GPL-3.0-or-later). No game files are included; not
+affiliated with Rockstar Games or Take-Two Interactive.
